@@ -1,0 +1,31 @@
+{
+  "drivers": [
+    {
+      "class": "Display",
+      "version": "31.0.15.5179",
+      "vendors": [
+        "NVIDIA",
+        "Intel",
+        "AMD"
+      ],
+      "package": {
+        "type": "inf",
+        "path": "C:/drivers/gpu/nv_disp.inf",
+        "sha256": "<put_hash_here>"
+      }
+    },
+    {
+      "class": "Net",
+      "version": "12.19.2.45",
+      "vendors": [
+        "Realtek",
+        "Intel"
+      ],
+      "package": {
+        "type": "inf",
+        "path": "C:/drivers/net/rt64win10.inf",
+        "sha256": "<put_hash_here>"
+      }
+    }
+  ]
+}
